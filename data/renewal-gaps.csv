@@ -1,0 +1,7 @@
+provider,plan,price_a_usd_per_month,price_b_usd_per_month,gap_usd_per_month,gap_type,formula,source_url,checked_date
+Hostinger,Premium,1.99,10.99,9.00,first term to renewal,10.99 minus 1.99,https://www.hostinger.com/web-hosting,2026-12-09
+Hostinger,Unlimited,2.79,16.99,14.20,first term to renewal,16.99 minus 2.79,https://www.hostinger.com/web-hosting,2026-12-09
+Hostinger,Pro,7.99,25.99,18.00,first term to renewal,25.99 minus 7.99,https://www.hostinger.com/web-hosting,2026-12-09
+Namecheap,Stellar,5.88,2.28,3.60,monthly view to yearly view,5.88 minus 2.28,https://www.namecheap.com/hosting/shared/,2026-12-09
+Namecheap,Stellar Plus,7.88,2.98,4.90,monthly view to yearly view,7.88 minus 2.98,https://www.namecheap.com/hosting/shared/,2026-12-09
+Namecheap,Stellar Business,11.88,4.98,6.90,monthly view to yearly view,11.88 minus 4.98,https://www.namecheap.com/hosting/shared/,2026-12-09
