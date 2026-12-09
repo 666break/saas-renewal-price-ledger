@@ -1,0 +1,11 @@
+provider,plan,term_printed_on_page,term_total_price_usd,monthly_equivalent_usd,renewal_price_usd,source_url,checked_date,note
+Namecheap,Stellar,monthly view vs yearly view,,2.28 (yearly view),not printed,https://www.namecheap.com/hosting/shared/,2026-12-09,yearly total not printed; monthly view 5.88
+Namecheap,Stellar Plus,monthly view vs yearly view,,2.98 (yearly view),not printed,https://www.namecheap.com/hosting/shared/,2026-12-09,yearly total not printed; monthly view 7.88
+Namecheap,Stellar Business,monthly view vs yearly view,,4.98 (yearly view),not printed,https://www.namecheap.com/hosting/shared/,2026-12-09,yearly total not printed; monthly view 11.88
+Hostinger,Premium,48 months,95.52,1.99,10.99 per month for 12 months,https://www.hostinger.com/web-hosting,2026-12-09,48-month term not a 12-month annual plan
+Hostinger,Unlimited,48 months,133.92,2.79,16.99 per month for 48 months,https://www.hostinger.com/web-hosting,2026-12-09,48-month term not a 12-month annual plan
+Hostinger,Pro,48 months,383.52,7.99,25.99 per month for 12 months,https://www.hostinger.com/web-hosting,2026-12-09,48-month term not a 12-month annual plan
+Cloudways,Starter,month to month,not printed,20,not printed,https://www.cloudways.com/en/pricing.php,2026-12-09,USD per month; no annual term
+Cloudways,Professional,month to month,not printed,30,not printed,https://www.cloudways.com/en/pricing.php,2026-12-09,USD per month; no annual term
+Cloudways,Growth,month to month,not printed,50,not printed,https://www.cloudways.com/en/pricing.php,2026-12-09,USD per month; no annual term
+Cloudways,Scale,month to month,not printed,100,not printed,https://www.cloudways.com/en/pricing.php,2026-12-09,USD per month; no annual term
